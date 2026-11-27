@@ -48,9 +48,7 @@ const home = [
   '</div><div class="statement-card">',
   '  <p class="statement-card__quote">' + site.tagline + '</p>',
   '  <p class="statement-card__sub">Private · Religious-sponsored · Mixed · Day</p><div class="statement-card__rule"></div>',
-  '  <p><strong>Motto:</strong> ' + pendingText(pending.motto) + '</p>',
-  '  <p><strong>Vision:</strong> ' + pendingText(pending.vision) + '</p>',
-  '  <p><strong>Mission:</strong> ' + pendingText(pending.mission) + '</p>',
+  '  <p class="statement-card__sub">Faith-based discipline · Close teacher mentorship · Alumni in national schools</p>',
   '</div></div></section>',
   '<section class="section section--tint"><div class="container"><div class="section-head"><div><p class="eyebrow">Learning pathways</p><h2>Pre-Primary through Junior School</h2></div><a class="link-arrow" href="/academics-alumni.html">Academics & alumni ' + icon('arrow', 'icon icon--inline') + '</a></div><div class="cards cards--three">',
   featureCard('book', 'Pre-Primary', 'Foundational early learning in a caring, faith-guided environment.'),
@@ -66,12 +64,11 @@ const home = [
   featureCard('pin', 'Accessible location', 'Pinned accurately to -1.337777, 34.685851 for easy directions.'),
   '</div></div></section>',
   ctaBand(),
-  '<section class="interview-banner"><div class="container interview-banner__inner"><div><p class="eyebrow eyebrow--light">Talk to the school</p><h2>Admissions enquiries are open</h2><p>Call or WhatsApp ' + site.phoneDisplay + ' to ask about vacancies, transfers and requirements. Visiting hours: ' + pendingText(pending.visitingHours) + '</p></div><div class="cta-band__actions"><a class="btn btn--gold" href="tel:+254721366449">Call ' + site.phoneDisplay + '</a><a class="btn btn--ghost-light" href="' + wa('Hello St. Anne’s Ntimaru Junior Academy, I would like to know about admission and visiting hours.') + '" target="_blank" rel="noopener noreferrer">WhatsApp Us</a></div></div></section>',
+  '<section class="interview-banner"><div class="container interview-banner__inner"><div><p class="eyebrow eyebrow--light">Talk to the school</p><h2>Admissions enquiries are open</h2><p>Call or WhatsApp ' + site.phoneDisplay + ' to ask about vacancies, transfers, visiting arrangements and entry requirements.</p></div><div class="cta-band__actions"><a class="btn btn--gold" href="tel:+254721366449">Call ' + site.phoneDisplay + '</a><a class="btn btn--ghost-light" href="' + wa('Hello St. Anne’s Ntimaru Junior Academy, I would like to know about admission and visiting hours.') + '" target="_blank" rel="noopener noreferrer">WhatsApp Us</a></div></div></section>',
   '<section class="section section--tint"><div class="container split split--reverse"><div class="map-panel"><iframe title="Map pin for St. Anne’s Ntimaru Junior Academy in Bwirege West" src="https://www.google.com/maps?q=-1.337777%2C34.685851&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div><div>',
   '  <p class="eyebrow">Find us</p><h2>Bwirege West, Ntimaru</h2><p>' + site.address + '</p>',
   '  <p class="detail-row">' + icon('pin') + '<span>GPS ' + site.gps + '<br>' + site.region + '</span></p>',
   '  <p class="detail-row">' + icon('phone') + '<span><a href="tel:+254721366449">' + site.phoneDisplay + '</a> / <a href="tel:+254721366449">+254 721 366 449</a></span></p>',
-  '  <p class="detail-row">' + icon('mail') + '<span>' + pendingText(pending.email) + '</span></p>',
   '  <a class="btn btn--primary" href="https://www.google.com/maps/search/?api=1&query=-1.337777%2C34.685851" target="_blank" rel="noopener noreferrer">Open directions ' + icon('arrow', 'icon icon--inline') + '</a>',
   '</div></div></section>',
 ].join('\n');
@@ -80,10 +77,10 @@ const inner = require('./build-inner');
 
 const pages = [
   ['index.html', 'Faith-based day school in Ntimaru, Migori County', 'St. Anne’s Ntimaru Junior Academy — CBC/CBE, Pre-Primary to JSS, Christian values and a safe day campus in Bwirege West, Kuria East.', home],
-  ['about.html', 'About Us', 'St. Anne’s Ntimaru — private religious-sponsored mixed day school in Bwirege West, with small classes and editable placeholders for leadership.', inner.about],
+  ['about.html', 'About Us', 'St. Anne’s Ntimaru — private religious-sponsored mixed day school in Bwirege West, with small classes and a faith-led environment.', inner.about],
   ['academics-alumni.html', 'Academics & Alumni', 'Pre-Primary, Primary and Junior Secondary School under CBC, plus alumni who progressed to Pangani Girls and Asumbi Girls.', inner.academics],
   ['sports-values.html', 'Sports & Values', 'Faith-based discipline, athletics and ball games representing Ntimaru Sub-County in Migori County school competitions.', inner.sports],
-  ['admissions.html', 'Admissions', 'Open intake for Pre-Primary, Primary and Junior School transfers at St. Anne’s Ntimaru. WhatsApp and call enquiry with document placeholders.', inner.admissions],
+  ['admissions.html', 'Admissions', 'Open intake for Pre-Primary, Primary and Junior School transfers at St. Anne’s Ntimaru. Enquire by WhatsApp or call.', inner.admissions],
   ['contact.html', 'Contact & Map', 'St. Anne’s Ntimaru Junior Academy, Bwirege West, Ntimaru — GPS -1.337777, 34.685851, phone 0721 366 449.', inner.contact],
 ];
 

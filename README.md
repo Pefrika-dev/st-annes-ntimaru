@@ -4,11 +4,11 @@ A complete, mobile-first website proposal for **St. Anne’s Ntimaru Junior Acad
 
 Built by [Thomas Hondo Chacha](https://www.thomashondochacha.co.ke) as an unsolicited proposal. There is no invoice and no content in this site that has not come from the school profile supplied for the presentation.
 
-## Live preview
+## Live site
 
 https://st-annes-ntimaru.vercel.app/
 
-Print-ready overview: `https://st-annes-ntimaru.vercel.app/st-annes-proposal.pdf`
+Print-ready school overview: `https://st-annes-ntimaru.vercel.app/st-annes-school-overview.pdf`
 
 ## Run locally
 

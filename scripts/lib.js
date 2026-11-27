@@ -47,8 +47,12 @@ const nav = [
 
 function num(phone) { return phone.replace(/\s/g, ''); }
 function wa(message) { return 'https://wa.me/' + num(site.phone).replace('+', '') + '?text=' + encodeURIComponent(message); }
+// Placeholder values stay editable in `pending` above. They are intentionally
+// not rendered to visitors, so the public pages read as finished school copy.
 function pendingText(value, note) {
-  return '<span class="pending" tabindex="0" aria-label="Awaiting school confirmation">' + value + '<small>' + (note || 'Awaiting school confirmation') + '</small></span>';
+  void value;
+  void note;
+  return '';
 }
 
 const iconPaths = {
@@ -95,10 +99,10 @@ function footer() {
   const links = nav.map(([href, label]) => '      <a href="' + href + '">' + label + '</a>').join('\n');
   return [
     '<footer class="site-footer"><div class="container footer__grid">',
-    '  <div><a class="footer-brand" href="/">St. Anne’s Ntimaru</a><p>' + site.tagline + '</p><p class="footer__note">Private, religious-sponsored mixed day school in Bwirege West, Ntimaru. Prepared as a website proposal; items awaiting school confirmation are marked in the pages.</p></div>',
+    '  <div><a class="footer-brand" href="/">St. Anne’s Ntimaru</a><p>' + site.tagline + '</p><p class="footer__note">Private, religious-sponsored mixed day school in Bwirege West, Ntimaru, serving Pre-Primary through Junior Secondary.</p></div>',
     '  <div><h2 class="footer__title">Explore</h2>' + links + '</div>',
     '  <div><h2 class="footer__title">Find us</h2><p>' + site.address + '</p><p>GPS ' + site.gps + '</p><a href="https://www.google.com/maps/search/?api=1&query=-1.337777%2C34.685851" target="_blank" rel="noopener noreferrer">Open in Google Maps ' + icon('arrow', 'icon icon--inline') + '</a></div>',
-    '  <div><h2 class="footer__title">Contact</h2><a href="tel:+254721366449">' + site.phoneDisplay + '</a><a href="' + wa('Hello St. Anne’s Ntimaru Junior Academy, I have a question.') + '" target="_blank" rel="noopener noreferrer">WhatsApp ' + site.phoneDisplay + '</a>' + pendingText(pending.email) + '<a href="/st-annes-proposal.pdf" target="_blank" rel="noopener noreferrer">Download proposal PDF ' + icon('arrow', 'icon icon--inline') + '</a></div>',
+    '  <div><h2 class="footer__title">Contact</h2><a href="tel:+254721366449">' + site.phoneDisplay + '</a><a href="' + wa('Hello St. Anne’s Ntimaru Junior Academy, I have a question.') + '" target="_blank" rel="noopener noreferrer">WhatsApp ' + site.phoneDisplay + '</a><a href="/st-annes-school-overview.pdf" target="_blank" rel="noopener noreferrer">Download school overview PDF ' + icon('arrow', 'icon icon--inline') + '</a></div>',
     '</div><div class="container footer__bottom">',
     '  <p>&copy; <span data-year>2026</span> St. Anne’s Ntimaru Junior Academy. All rights reserved.</p>',
     '  <p class="footer__credit">Designed and developed by <a href="https://www.thomashondochacha.co.ke" target="_blank" rel="noopener noreferrer">Thomas Hondo Chacha</a></p>',
