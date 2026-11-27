@@ -1,14 +1,12 @@
-# St. Anne’s Ntimaru — website proposal
+# St. Anne’s Ntimaru — website
 
-A complete, mobile-first website proposal for **St. Anne’s Ntimaru Junior Academy** in Bwirege West, Ntimaru Division, Kuria East, Migori County, Kenya.
+A complete, mobile-first website for **St. Anne’s Ntimaru Junior Academy** in Bwirege West, Ntimaru Division, Kuria East, Migori County, Kenya.
 
-Built by [Thomas Hondo Chacha](https://www.thomashondochacha.co.ke) as an unsolicited proposal. There is no invoice and no content in this site that has not come from the school profile supplied for the presentation.
+Built by [Thomas Hondo Chacha](https://www.thomashondochacha.co.ke) as an unsolicited concept. There is no invoice and no content in this site that has not come from the school profile supplied.
 
 ## Live site
 
 https://st-annes-ntimaru.vercel.app/
-
-Print-ready school overview: `https://st-annes-ntimaru.vercel.app/st-annes-school-overview.pdf`
 
 ## Run locally
 
